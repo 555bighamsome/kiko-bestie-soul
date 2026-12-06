@@ -6582,3 +6582,4 @@
 - [2026-12-05] V13-Update: Intelligence=Running Local LLMs on macOS: Apple Silicon Optimization Guide, Horizon=The best new AI agents in 2026 - Product Hunt
 - [2026-12-05] V13-Update: Intelligence=Local LLMs on Apple Silicon 2026: M5 Pro, Max, Ultra, M6, Horizon=Best Local AI Agents for Mac in 2026 (Top 8 Ranked)
 - [2026-12-05] V13-Update: Intelligence=Local LLMs on Apple Silicon Mac 2026 | M5 Setup Guide - SitePoint, Horizon=10 Best AI Assistants for Mac in 2026 (Tested)
+- [2026-12-06] V13-Update: Intelligence=Local LLMs on Apple Silicon Mac 2026 | M5 Setup Guide - SitePoint, Horizon=Best Local AI Agents for Mac in 2026 (Top 8 Ranked)
