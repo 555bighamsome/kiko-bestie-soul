@@ -6610,3 +6610,4 @@
 - [2026-12-07] V13-Update: Intelligence=Local LLM on Apple Silicon 2026: Metal, MLX, and llama.cpp, Horizon=10 Best AI Assistants for Mac in 2026 (Tested)
 - [2026-12-07] V13-Update: Intelligence=Local LLMs on Apple Silicon Mac 2026 | M5 Setup Guide - SitePoint, Horizon=Best Local AI Agents for Mac in 2026 (Top 8 Ranked)
 - [2026-12-07] V13-Update: Intelligence=Local LLMs on Apple Silicon Mac 2026 | M5 Setup Guide - SitePoint, Horizon=Best Mac Automation Tools in 2026, Compared | Buttons
+- [2026-12-07] V13-Update: Intelligence=Apple Silicon LLM Inference Optimization: The Complete Guide to Maximum ..., Horizon=Best Mac Automation Tools in 2026, Compared | Buttons
