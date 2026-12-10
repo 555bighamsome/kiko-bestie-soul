@@ -6671,3 +6671,4 @@
 - [2026-12-10] V13-Update: Intelligence=Local LLMs on Apple Silicon Mac 2026 | M5 Setup Guide - SitePoint, Horizon=30 Best AI Agent GitHub Repos (December 2026) — Frameworks & Tools ...
 - [2026-12-10] V13-Update: Intelligence=[2610.31479] Evaluating the Applicability of LLM Inference ..., Horizon=10 Best AI Software for Mac in 2026 - The Mac Observer
 - [2026-12-10] V13-Update: Intelligence=[2610.31479] Evaluating the Applicability of LLM Inference ..., Horizon=10 Best AI Software for Mac in 2026 - The Mac Observer
+- [2026-12-10] V13-Update: Intelligence=Local LLMs on Apple Silicon Mac 2026 | M5 Setup Guide - SitePoint, Horizon=Best AI Agents in 2026: 13 Tools for Autonomous Work
