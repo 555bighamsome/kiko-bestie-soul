@@ -6709,3 +6709,4 @@
 - [2026-12-11] V13-Update: Intelligence=[2610.31479] Evaluating the Applicability of LLM Inference ..., Horizon=AI Agents in Automation | Automation Atlas
 - [2026-12-11] V13-Update: Intelligence=[2610.31479] Evaluating the Applicability of LLM Inference ..., Horizon=Best Local AI Agents for Mac in 2026 (Top 8 Ranked)
 - [2026-12-11] V13-Update: Intelligence=Local LLMs on Apple Silicon Mac 2026 | M5 Setup Guide - SitePoint, Horizon=Best Local AI Agents for Mac in 2026 (Top 8 Ranked)
+- [2026-12-11] V13-Update: Intelligence=Running Local LLMs on macOS: Apple Silicon Optimization Guide, Horizon=AI Agents in Automation | Automation Atlas
