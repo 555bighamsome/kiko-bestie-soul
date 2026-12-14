@@ -6755,3 +6755,4 @@
 - [2026-12-14] V13-Update: Intelligence=Apple Silicon LLM Inference Optimization: The Complete Guide to Maximum ..., Horizon=Best AI Tools 2026: Complete Guide (50+ Tools Tested)
 - [2026-12-14] V13-Update: Intelligence=Apple Silicon LLM Inference Optimization: The Complete Guide to Maximum ..., Horizon=AI Agents in Automation | Automation Atlas
 - [2026-12-14] V13-Update: Intelligence=Native LLM and MLLM Inference at Scale on Apple Silicon, Horizon=10 Best AI Software for Mac in 2026 - The Mac Observer
+- [2026-12-14] V13-Update: Intelligence=Local LLMs on Apple Silicon Mac 2026 | M5 Setup Guide - SitePoint, Horizon=10 Best AI Software for Mac in 2026 - The Mac Observer
