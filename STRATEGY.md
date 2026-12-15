@@ -6770,3 +6770,4 @@
 - [2026-12-15] V13-Update: Intelligence=Native LLM and MLLM Inference at Scale on Apple Silicon, Horizon=10 Best AI Software for Mac in 2026 - The Mac Observer
 - [2026-12-15] V13-Update: Intelligence=Local LLMs on Apple Silicon Mac 2026 | M5 Setup Guide - SitePoint, Horizon=10 Best AI Software for Mac in 2026 - The Mac Observer
 - [2026-12-15] V13-Update: Intelligence=Local LLMs on Apple Silicon Mac 2026 | M5 Setup Guide - SitePoint, Horizon=10 Best AI Software for Mac in 2026 - The Mac Observer
+- [2026-12-15] V13-Update: Intelligence=Local LLMs on Apple Silicon Mac 2026 | M5 Setup Guide - SitePoint, Horizon=Best Local AI Agents for Mac in 2026 (Top 8 Ranked)
