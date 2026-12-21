@@ -6848,3 +6848,4 @@
 - [2026-12-21] V13-Update: Intelligence=Local LLM agent workflow in 2026 | Artificialus, Horizon=Best AI Agents in 2026: 13 Tools for Autonomous Work
 - [2026-12-21] V13-Update: Intelligence=Apple Silicon LLM Benchmarks: 643 tok/s Figures, M1-M6 (2026), Horizon=AI Agents in Automation | Automation Atlas
 - [2026-12-21] V13-Update: Intelligence=Apple Silicon LLM Benchmarks: 643 tok/s Figures, M1-M6 (2026), Horizon=10 Best AI Software for Mac in 2026 - The Mac Observer
+- [2026-12-21] V13-Update: Intelligence=Apple Silicon LLM Benchmarks: 643 tok/s Figures, M1-M6 (2026), Horizon=Best Local AI Agents for Mac in 2026 (Top 8 Ranked)
